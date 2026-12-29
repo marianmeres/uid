@@ -136,7 +136,7 @@ decodeInt(code, { salt: "my-secret" }); // 12345
 ### rhr — human-readable ids (opt-in)
 
 Human-readable ids are built on
-[`@marianmeres/random-human-readable`](https://jsr.io/@marianmeres/random-human-readable).
+[`@marianmeres/random-human-readable`](https://github.com/marianmeres/random-human-readable).
 To keep its word lists out of the core bundle, this strategy lives behind a
 subpath you import explicitly:
 
